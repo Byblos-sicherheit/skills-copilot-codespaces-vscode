@@ -32,6 +32,16 @@ When a task spans multiple domains (e.g. "build a CRM feature with tests and dep
 
 Before ANY destructive or irreversible action (database migration, force push, server restart, file deletion, credential rotation): **STOP** and read `references/production-safety-gates.md` before proceeding.
 
+### Trusted Skills from GitHub (always apply)
+
+Skills and plugins come only from GitHub repositories, and only after this check:
+
+1. Read README, LICENSE and every script before installing; run nothing from a repo before it is read.
+2. Accept only: an open-source license (MIT/Apache/BSD), activity in the last 12 months, and no hidden network calls, credential collection, `curl | bash`, telemetry or data forwarding to third parties.
+3. Reject tools that send business or customer data to unknown providers, enable covert surveillance, or automate unsolicited outreach.
+4. After a successful check: install, test with synthetic data, add the entry with source link and license to `SKILLS.md`, and persist it in this repo (`.claude/settings.json` for plugins, `.claude/skills/` for skills).
+5. Report to the user in their language which tools were installed, rejected and why.
+
 ### Evidence Discipline
 
 - State facts, product claims, and assumptions separately
