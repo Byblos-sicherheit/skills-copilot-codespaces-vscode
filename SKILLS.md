@@ -1,0 +1,67 @@
+# كل المهارات والإضافات (Byblos)
+
+آخر تحديث: 30.11.2026. هالملف هو "الرابط الواحد" لكل المهارات. أي مهارة جديدة بتنضاف هون بعد فحصها.
+
+## كيف بتنحفظ المهارات (دائماً)
+
+- **الإضافات (Plugins):** مكتوبة بملف `.claude/settings.json`. لما تفتح Claude Code بهالمستودع، بيعرض عليك يثبّتها تلقائياً.
+- **المهارات الخاصة:** موجودة بمجلد `.claude/skills/` بهالمستودع، وبتشتغل لحالها بأي جلسة فيها هالمستودع.
+- **على جهازك:** افتح Claude Code من داخل مجلد هالمستودع، أو انسخ المجلد `.claude/skills/<اسم المهارة>` لـ `~/.claude/skills/`.
+
+## الإضافات المثبّتة والمفحوصة
+
+| الإضافة | شو بتعمل | المصدر على GitHub | الترخيص |
+|---|---|---|---|
+| claude-code-setup | اقتراحات لإعداد Claude Code (hooks، أتمتة) – من Anthropic | https://github.com/anthropics/claude-plugins-official | Apache-2.0 |
+| unslop-anything (Unslopovich) | بيخلّي النصوص طبيعية وأقل "روبوتية" | https://github.com/erkamyaman/unslopovich | MIT |
+| tokeneconomizer | بيوفّر استهلاك التوكنز – من Microsoft | https://github.com/microsoft/TokenEconomizer | MIT |
+| rea-video | تحليل فيديو مشهد بمشهد وطريقة إعادة صنعه | https://github.com/JuneYaooo/rea-video | Apache-2.0 |
+| replica-skill | تحليل تطبيق وبناء نسخة خاصة فيك | https://github.com/Jakeschincariol/replica-skill | MIT |
+| website-rebuilder (مهارة) | بيلاقي مواقع قديمة لشركات وبيبنيلها نموذج جديد + صورة قبل/بعد + بطاقة عرض | https://github.com/pantheonmarketing/claude-website-rebuilder | MIT |
+
+**على جهازك بس (مش بالسحابة):**
+- Claude Mem: https://github.com/thedotmack/claude-mem (Apache-2.0)
+- Orca: https://orca.dev (تطبيق سطح مكتب)
+
+**ما انصح فيها (مفحوصة ومرفوضة):**
+- RuView: مراقبة الناس من ورا الحيطان، وفيها مشاكل قانونية.
+- freellmapi: بتبعت كل بياناتك لطرف تالت.
+- BLA: ما إلها فايدة إلك.
+
+## مهارات مجموعة Byblos (بهالمستودع)
+
+animation · byblos-master · engineering · free-services · infrastructure · interface-design · marketing · meta-harness · meta-observer · nosql · playwright · security-audit · seo · setup · technical-it-analyst · ui-styling · website-rebuilder
+
+## طلبات جاهزة للنسخ
+
+**تجهيز website-rebuilder بجلسة جديدة:**
+```
+شغّل bash .claude/skills/website-rebuilder/setup.sh وقلّي إذا كل شي OK.
+```
+
+**البحث عن أول شركة (غيّر المجال والمدينة):**
+```
+استخدم مهارة website-rebuilder للبحث عن شركات <المجال> في <المدينة> مواقعها قديمة.
+اعرض عليّ أفضل شركة مع الرابط وسبب الاختيار. لا تبدأ البناء قبل موافقتي.
+بعد موافقتي، استخدم معلومات الشركة وصورها الحقيقية لبناء نموذج موقع من أربع صفحات يناسب الموبايل، وجهّز صورة قبل وبعد. لا تخترع معلومات، ولا تنشر شيئًا أو تتواصل مع الشركة.
+```
+
+**تجربة على موقعك أنت:**
+```
+استخدم مهارة website-rebuilder على https://byblos-sicherheit.de . ابنِ نموذجاً من أربع صفحات بمعلوماتنا الحقيقية فقط وجهّز صورة قبل وبعد. لا تنشر شيئاً.
+```
+
+**تحليل فيديو:**
+```
+استخدم rea-video لتحليل هذا الفيديو (أملك حق استخدامه): <المسار> واقترح خطة لفيديو مشابه.
+```
+
+**فحص مهارة جديدة من GitHub قبل التثبيت:**
+```
+افحص هذا المستودع قبل التثبيت حسب قواعد المهارات الموثوقة في CLAUDE.md: <رابط GitHub>. لا تشغّل أي سكربت قبل الفحص.
+```
+
+## مهم
+
+- بألمانيا ممنوع تبعت إيميلات إعلانية لشركات بدون موافقتهم (§7 UWG). اعرض النموذج بزيارة أو بمكالمة.
+- إذا اشتغلت بالسحابة، كل شي مثبّت بيضيع لما تخلص الجلسة، إلا الأشياء المحفوظة بهالمستودع.

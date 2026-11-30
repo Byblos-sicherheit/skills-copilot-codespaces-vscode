@@ -1,0 +1,16 @@
+{
+  "extraKnownMarketplaces": {
+    "claude-plugins-official": { "source": { "source": "github", "repo": "anthropics/claude-plugins-official" } },
+    "unslop-anything": { "source": { "source": "github", "repo": "erkamyaman/unslopovich" } },
+    "tokeneconomizer": { "source": { "source": "github", "repo": "microsoft/TokenEconomizer" } },
+    "rea-video": { "source": { "source": "github", "repo": "JuneYaooo/rea-video" } },
+    "replica-skill": { "source": { "source": "github", "repo": "Jakeschincariol/replica-skill" } }
+  },
+  "enabledPlugins": {
+    "claude-code-setup@claude-plugins-official": true,
+    "unslop-anything@unslop-anything": true,
+    "tokeneconomizer@tokeneconomizer": true,
+    "rea-video@rea-video": true,
+    "replica-skill@replica-skill": true
+  }
+}
