@@ -18,6 +18,7 @@
 | rea-video | تحليل فيديو مشهد بمشهد وطريقة إعادة صنعه | https://github.com/JuneYaooo/rea-video | Apache-2.0 |
 | replica-skill | تحليل تطبيق وبناء نسخة خاصة فيك | https://github.com/Jakeschincariol/replica-skill | MIT |
 | website-rebuilder (مهارة) | بيلاقي مواقع قديمة لشركات وبيبنيلها نموذج جديد + صورة قبل/بعد + بطاقة عرض | https://github.com/pantheonmarketing/claude-website-rebuilder | MIT |
+| web-performance-audit (مهارة Byblos) | بيقيس سرعة تحميل الموقع ويقترح تحسينات (صور، خطوط، كاش، JavaScript)، وما بيعدّل قبل موافقتك + تقرير قبل/بعد | مكتوبة بهالمستودع، مبنية على Google web.dev و MDN | — |
 
 **على جهازك بس (مش بالسحابة):**
 - Claude Mem: https://github.com/thedotmack/claude-mem (Apache-2.0)
@@ -27,10 +28,11 @@
 - RuView: مراقبة الناس من ورا الحيطان، وفيها مشاكل قانونية.
 - freellmapi: بتبعت كل بياناتك لطرف تالت.
 - BLA: ما إلها فايدة إلك.
+- Kapso (ربط واتساب): محادثات الزباين بتمرق من سيرفراتهم، وبتحتاج عقد معالجة بيانات (DSGVO)، والمستودعات بلا ترخيص.
 
 ## مهارات مجموعة Byblos (بهالمستودع)
 
-animation · byblos-master · engineering · free-services · infrastructure · interface-design · marketing · meta-harness · meta-observer · nosql · playwright · security-audit · seo · setup · technical-it-analyst · ui-styling · website-rebuilder
+animation · byblos-master · engineering · free-services · infrastructure · interface-design · marketing · meta-harness · meta-observer · nosql · playwright · security-audit · seo · setup · technical-it-analyst · ui-styling · web-performance-audit · website-rebuilder
 
 ## طلبات جاهزة للنسخ
 
@@ -49,6 +51,11 @@ animation · byblos-master · engineering · free-services · infrastructure · 
 **تجربة على موقعك أنت:**
 ```
 استخدم مهارة website-rebuilder على https://byblos-sicherheit.de . ابنِ نموذجاً من أربع صفحات بمعلوماتنا الحقيقية فقط وجهّز صورة قبل وبعد. لا تنشر شيئاً.
+```
+
+**فحص سرعة الموقع:**
+```
+استخدم مهارة web-performance-audit على https://byblos-sicherheit.de . قِس أولاً على جوال ضعيف وإنترنت بطيء، وأعطني خطة P0/P1/P2. لا تعدّل شيئاً قبل موافقتي.
 ```
 
 **تحليل فيديو:**
