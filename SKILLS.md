@@ -18,6 +18,7 @@
 | rea-video | تحليل فيديو مشهد بمشهد وطريقة إعادة صنعه | https://github.com/JuneYaooo/rea-video | Apache-2.0 |
 | replica-skill | تحليل تطبيق وبناء نسخة خاصة فيك | https://github.com/Jakeschincariol/replica-skill | MIT |
 | website-rebuilder (مهارة) | بيلاقي مواقع قديمة لشركات وبيبنيلها نموذج جديد + صورة قبل/بعد + بطاقة عرض | https://github.com/pantheonmarketing/claude-website-rebuilder | MIT |
+| expo (من شركة Expo الرسمية) | تطبيق آيفون وأندرويد من أي لابتوب (حتى ويندوز): 23 مهارة (Expo Go، Router، EAS Build، رفع على App Store/Google Play) | https://github.com/expo/skills | MIT |
 | web-performance-audit (مهارة Byblos) | بيقيس سرعة تحميل الموقع ويقترح تحسينات (صور، خطوط، كاش، JavaScript)، وما بيعدّل قبل موافقتك + تقرير قبل/بعد | مكتوبة بهالمستودع، مبنية على Google web.dev و MDN | — |
 
 **على جهازك بس (مش بالسحابة):**
@@ -29,6 +30,14 @@
 - freellmapi: بتبعت كل بياناتك لطرف تالت.
 - BLA: ما إلها فايدة إلك.
 - Kapso (ربط واتساب): محادثات الزباين بتمرق من سيرفراتهم، وبتحتاج عقد معالجة بيانات (DSGVO)، والمستودعات بلا ترخيص.
+- Bland (Claude بيتصل فيك): خدمة أمريكية مدفوعة، والبيانات بتطلع برا أوروبا. البديل: إشعارات تطبيق Claude.
+- "حزمة الإطلاق الآمن" المدفوعة (49 ر.س) واشتراك النشرة على واتساب: ما منشتري ولا منشترك. كل اللي فيها موجود مجاناً هون.
+
+**مفحوصة وآمنة، بس مش لازمة هلأ (منركّبها وقت الحاجة):**
+- wacrm: https://github.com/ArnasDon/wacrm (MIT). تطبيق CRM كامل لواتساب، مش مهارة. محادثات الزباين بتمرق من Meta و Supabase وممكن OpenAI/Groq، يعني بدها عقد معالجة بيانات (DSGVO). عندك Byblos-CRM أصلاً.
+- rust-anything: https://github.com/erkamyaman/rust-anything (MIT، بلا تتبّع). بيحوّل برامج للغة Rust. ما بتلزم Byblos.
+- mcp-read-website-fast: https://github.com/just-every/mcp-read-website-fast (MIT). بيخلّي Claude يقرأ مواقع. Claude بيعرف يقرأ مواقع لحاله، والمواقع الممنوعة بالسحابة بتضل ممنوعة معه.
+- free-for-dev (استضافة وإيميل وذكاء اصطناعي مجاني): https://github.com/ripienaar/free-for-dev. مدموجة بمهارة free-services.
 
 ## مهارات مجموعة Byblos (بهالمستودع)
 
@@ -61,6 +70,11 @@ animation · byblos-master · engineering · free-services · infrastructure · 
 **تحليل فيديو:**
 ```
 استخدم rea-video لتحليل هذا الفيديو (أملك حق استخدامه): <المسار> واقترح خطة لفيديو مشابه.
+```
+
+**تطبيق موبايل (آيفون/أندرويد) بـ Expo:**
+```
+استخدم مهارات expo: اعملي تطبيق بسيط لـ Byblos (صفحة خدمات + زر اتصال) وشغّله على تلفوني عبر Expo Go. اشرحلي كل خطوة بالعربي.
 ```
 
 **فحص مهارة جديدة من GitHub قبل التثبيت:**

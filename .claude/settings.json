@@ -11,6 +11,7 @@
     "unslop-anything@unslop-anything": true,
     "tokeneconomizer@tokeneconomizer": true,
     "rea-video@rea-video": true,
-    "replica-skill@replica-skill": true
+    "replica-skill@replica-skill": true,
+    "expo@claude-plugins-official": true
   }
 }
