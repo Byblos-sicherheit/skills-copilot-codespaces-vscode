@@ -20,6 +20,8 @@
 | superpowers | طريقة شغل كاملة للبرمجة: عصف أفكار، خطة، اختبارات أول (TDD)، تصحيح أخطاء منهجي، مراجعة | https://github.com/obra/superpowers | MIT |
 | mattpocock-skills | مهارات مهندس حقيقي: تشخيص الأخطاء، TDD، تحويل الفكرة لمواصفات ومهام، تحسين البنية | https://github.com/mattpocock/skills | MIT |
 | andrej-karpathy-skills | قواعد بتخلّي Claude يفكّر قبل ما يكتب، يبسّط، ويغيّر بس اللازم | https://github.com/multica-ai/andrej-karpathy-skills | MIT |
+| launch-readiness (مهارة Byblos) | فحص قبل الإطلاق: الأسرار، لوحة الإدارة، حد محاولات الدخول، رسائل الخطأ، تسجيل خروج إجباري، والـ 15 مفهوم (متى بتحتاج كل واحد) | مكتوبة بهالمستودع، مبنية على OWASP | — |
+| app-store-launch (مهارة Byblos) | تطبيق آيفون وأندرويد للمتجر: Expo + Supabase + فحص مراجعة Apple + اختبار Google (12 مختبر، 14 يوم) | مكتوبة بهالمستودع، مبنية على شروط Apple و Google و Expo | — |
 | website-rebuilder (مهارة) | بيلاقي مواقع قديمة لشركات وبيبنيلها نموذج جديد + صورة قبل/بعد + بطاقة عرض | https://github.com/pantheonmarketing/claude-website-rebuilder | MIT |
 | expo (من شركة Expo الرسمية) | تطبيق آيفون وأندرويد من أي لابتوب (حتى ويندوز): 23 مهارة (Expo Go، Router، EAS Build، رفع على App Store/Google Play) | https://github.com/expo/skills | MIT |
 | web-performance-audit (مهارة Byblos) | بيقيس سرعة تحميل الموقع ويقترح تحسينات (صور، خطوط، كاش، JavaScript)، وما بيعدّل قبل موافقتك + تقرير قبل/بعد | مكتوبة بهالمستودع، مبنية على Google web.dev و MDN | — |
@@ -41,6 +43,11 @@
 **موجودة أصلاً:**
 - ECC (Everything Claude Code): https://github.com/affaan-m/ECC (MIT). مركّبة ومستعملة بـ Byblos-CRM (الوكلاء والقواعد وحماية GateGuard). تركيبها مرة تانية بيكرّر الـ hooks.
 
+**على جهازك بس، وبشروط:**
+- Freefall (تتحكّم بالكمبيوتر بصوتك): https://github.com/walidboulanouar/freefall (MIT). نظيف، بس بيبعت صورة الشاشة وصوتك لمزوّد الذكاء الاصطناعي (OpenAI/Anthropic/Google). شاشتك فيها بيانات زباين، فلازم موديل محلي (Ollama) أو ما تستعمله على جهاز الـ CRM. التثبيت `curl | sh` ممنوع عنا، استعمل ملف التنزيل من صفحة Releases.
+- OpenJarvis (Stanford): https://github.com/open-jarvis/OpenJarvis (Apache-2.0). الإحصائيات مطفية افتراضياً. بس التثبيت بـ `curl | bash` ممنوع عنا، وربط Gmail بيعطيه بريدك. جرّبه بحساب تجريبي وموديل محلي بس، مش ببريد الشركة.
+- mobile-mcp: https://github.com/mobile-next/mobile-mcp (Apache-2.0). بيخلّي Claude يجرّب التطبيق بالمحاكي. فيه تتبّع مفعّل افتراضياً، فلازم دايماً `MOBILEMCP_DISABLE_TELEMETRY=1`. بيحتاج محاكي على جهازك (مش بالسحابة).
+
 **مفحوصة وآمنة، بس مش لازمة هلأ (منركّبها وقت الحاجة):**
 - wacrm: https://github.com/ArnasDon/wacrm (MIT). تطبيق CRM كامل لواتساب، مش مهارة. محادثات الزباين بتمرق من Meta و Supabase وممكن OpenAI/Groq، يعني بدها عقد معالجة بيانات (DSGVO). عندك Byblos-CRM أصلاً.
 - rust-anything: https://github.com/erkamyaman/rust-anything (MIT، بلا تتبّع). بيحوّل برامج للغة Rust. ما بتلزم Byblos.
@@ -49,7 +56,7 @@
 
 ## مهارات مجموعة Byblos (بهالمستودع)
 
-animation · byblos-master · engineering · free-services · infrastructure · interface-design · marketing · meta-harness · meta-observer · nosql · playwright · security-audit · seo · setup · technical-it-analyst · ui-styling · web-performance-audit · website-rebuilder
+animation · byblos-master · engineering · free-services · infrastructure · interface-design · marketing · meta-harness · meta-observer · nosql · playwright · security-audit · seo · setup · technical-it-analyst · ui-styling · web-performance-audit · website-rebuilder · launch-readiness · app-store-launch
 
 ## طلبات جاهزة للنسخ
 
@@ -88,6 +95,16 @@ animation · byblos-master · engineering · free-services · infrastructure · 
 **تصليح خطأ أو ميزة جديدة بطريقة مرتبة:**
 ```
 استخدم superpowers و karpathy-guidelines: <وصف المشكلة أو الميزة>. اكتب خطة قصيرة، اختبار أول، وغيّر بس اللازم.
+```
+
+**فحص قبل الإطلاق:**
+```
+استخدم launch-readiness على مشروعي. اعطيني تقرير أول (A الأمان، B تسجيل الخروج، C المفاهيم المهمة هلأ) وما تغيّر شي قبل موافقتي.
+```
+
+**تطبيق للمتجر:**
+```
+استخدم app-store-launch و expo: ابنيلي تطبيق <الوصف>، افحصه زي مراجع Apple، وما تقول إنه منشور قبل ما يكون منشور فعلاً.
 ```
 
 **فحص مهارة جديدة من GitHub قبل التثبيت:**
