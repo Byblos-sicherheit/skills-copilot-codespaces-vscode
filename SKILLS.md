@@ -34,6 +34,7 @@
 - RuView: مراقبة الناس من ورا الحيطان، وفيها مشاكل قانونية.
 - freellmapi: بتبعت كل بياناتك لطرف تالت.
 - BLA: ما إلها فايدة إلك.
+- jailbreak-every-ai: لكسر حماية برامج الذكاء الاصطناعي. ممنوع بشروط الاستخدام وبيعرّض حساباتك للإيقاف.
 - Kapso (ربط واتساب): محادثات الزباين بتمرق من سيرفراتهم، وبتحتاج عقد معالجة بيانات (DSGVO)، والمستودعات بلا ترخيص.
 - Bland (Claude بيتصل فيك): خدمة أمريكية مدفوعة، والبيانات بتطلع برا أوروبا. البديل: إشعارات تطبيق Claude.
 - "حزمة الإطلاق الآمن" المدفوعة (49 ر.س) واشتراك النشرة على واتساب: ما منشتري ولا منشترك. كل اللي فيها موجود مجاناً هون.
@@ -49,6 +50,9 @@
 - mobile-mcp: https://github.com/mobile-next/mobile-mcp (Apache-2.0). بيخلّي Claude يجرّب التطبيق بالمحاكي. فيه تتبّع مفعّل افتراضياً، فلازم دايماً `MOBILEMCP_DISABLE_TELEMETRY=1`. بيحتاج محاكي على جهازك (مش بالسحابة).
 
 **مفحوصة وآمنة، بس مش لازمة هلأ (منركّبها وقت الحاجة):**
+- Astryx (Meta): https://github.com/meta/astryx (MIT). مكتبة تصميم (150+ مكوّن، React 19). مفيدة لما نبني موقع أو تطبيق ويب جديد بـ React. الـ CRM مبني بـ Streamlit، فما بتنفع فيه. ما في تتبّع.
+- mobile-agent-testers: https://github.com/pierridotite/mobile-agent-testers (MIT، عمره أيام). 20 مختبر AI على موبايلات وهمية بـ GitHub Actions. بيحتاج تطبيق موبايل جاهز (ما عنا هلأ)، ومستودع عام عشان المجاني، ومفتاح Claude كـ Secret، وبيكلّف تقريباً 0.14–0.56$ لكل موبايل. منرجعله لما يصير عنا تطبيق.
+- NOCA (NVIDIA): https://github.com/NVIDIA/NOCA (Apache-2.0). أداة بحث تجريبية عن أمان الـ Agents اللي بتتحكّم بالكمبيوتر. بتحتاج أجهزة وهمية (VMs) و Sandbox. مش للاستعمال اليومي بالشركة.
 - wacrm: https://github.com/ArnasDon/wacrm (MIT). تطبيق CRM كامل لواتساب، مش مهارة. محادثات الزباين بتمرق من Meta و Supabase وممكن OpenAI/Groq، يعني بدها عقد معالجة بيانات (DSGVO). عندك Byblos-CRM أصلاً.
 - rust-anything: https://github.com/erkamyaman/rust-anything (MIT، بلا تتبّع). بيحوّل برامج للغة Rust. ما بتلزم Byblos.
 - mcp-read-website-fast: https://github.com/just-every/mcp-read-website-fast (MIT). بيخلّي Claude يقرأ مواقع. Claude بيعرف يقرأ مواقع لحاله، والمواقع الممنوعة بالسحابة بتضل ممنوعة معه.
