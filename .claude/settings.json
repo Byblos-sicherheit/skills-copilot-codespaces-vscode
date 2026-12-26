@@ -1,13 +1,7 @@
 {
-  "extraKnownMarketplaces": {
-    "claude-plugins-official": { "source": { "source": "github", "repo": "anthropics/claude-plugins-official" } },
-    "unslop-anything": { "source": { "source": "github", "repo": "erkamyaman/unslopovich" } },
-    "tokeneconomizer": { "source": { "source": "github", "repo": "microsoft/TokenEconomizer" } },
-    "rea-video": { "source": { "source": "github", "repo": "JuneYaooo/rea-video" } },
-    "replica-skill": { "source": { "source": "github", "repo": "Jakeschincariol/replica-skill" } },
-    "superpowers-dev": { "source": { "source": "github", "repo": "obra/superpowers" } },
-    "mattpocock": { "source": { "source": "github", "repo": "mattpocock/skills" } },
-    "karpathy-skills": { "source": { "source": "github", "repo": "multica-ai/andrej-karpathy-skills" } }
+  "env": {
+    "MOBILEMCP_DISABLE_TELEMETRY": "1",
+    "DO_NOT_TRACK": "1"
   },
   "enabledPlugins": {
     "claude-code-setup@claude-plugins-official": true,
@@ -18,6 +12,117 @@
     "expo@claude-plugins-official": true,
     "superpowers@superpowers-dev": true,
     "mattpocock-skills@mattpocock": true,
-    "andrej-karpathy-skills@karpathy-skills": true
-  }
+    "andrej-karpathy-skills@karpathy-skills": true,
+    "ecc@ecc": true,
+    "rea@rea": true,
+    "mobile-agent-testers@mobile-agent-testers": true,
+    "claude-mem@thedotmack": true,
+    "rust-anything@rust-anything": true,
+    "astryx@astryx": true,
+    "ruview@ruview": true,
+    "ruview-live@ruview": true,
+    "mobile-mcp@mobile-mcp": true
+  },
+  "extraKnownMarketplaces": {
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    },
+    "unslop-anything": {
+      "source": {
+        "source": "github",
+        "repo": "erkamyaman/unslopovich"
+      }
+    },
+    "tokeneconomizer": {
+      "source": {
+        "source": "github",
+        "repo": "microsoft/TokenEconomizer"
+      }
+    },
+    "rea-video": {
+      "source": {
+        "source": "github",
+        "repo": "JuneYaooo/rea-video"
+      }
+    },
+    "replica-skill": {
+      "source": {
+        "source": "github",
+        "repo": "Jakeschincariol/replica-skill"
+      }
+    },
+    "superpowers-dev": {
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers"
+      }
+    },
+    "mattpocock": {
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills"
+      }
+    },
+    "karpathy-skills": {
+      "source": {
+        "source": "github",
+        "repo": "multica-ai/andrej-karpathy-skills"
+      }
+    },
+    "ecc": {
+      "source": {
+        "source": "github",
+        "repo": "affaan-m/ECC"
+      }
+    },
+    "rea": {
+      "source": {
+        "source": "github",
+        "repo": "morluto/rea"
+      }
+    },
+    "mobile-agent-testers": {
+      "source": {
+        "source": "github",
+        "repo": "pierridotite/mobile-agent-testers"
+      }
+    },
+    "thedotmack": {
+      "source": {
+        "source": "github",
+        "repo": "thedotmack/claude-mem"
+      }
+    },
+    "rust-anything": {
+      "source": {
+        "source": "github",
+        "repo": "erkamyaman/rust-anything"
+      }
+    },
+    "astryx": {
+      "source": {
+        "source": "github",
+        "repo": "meta/astryx"
+      }
+    },
+    "ruview": {
+      "source": {
+        "source": "github",
+        "repo": "ruvnet/RuView"
+      }
+    },
+    "mobile-mcp": {
+      "source": {
+        "source": "github",
+        "repo": "mobile-next/mobile-mcp"
+      }
+    }
+  },
+  "enabledMcpjsonServers": [
+    "bla",
+    "read-website-fast"
+  ]
 }

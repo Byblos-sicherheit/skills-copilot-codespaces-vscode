@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "bla": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "bla-agents@3.13.1",
+        "mcp"
+      ]
+    },
+    "read-website-fast": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@just-every/mcp-read-website-fast",
+        "serve"
+      ]
+    }
+  }
+}
