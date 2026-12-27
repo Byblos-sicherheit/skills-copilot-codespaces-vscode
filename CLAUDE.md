@@ -32,15 +32,25 @@ When a task spans multiple domains (e.g. "build a CRM feature with tests and dep
 
 Before ANY destructive or irreversible action (database migration, force push, server restart, file deletion, credential rotation): **STOP** and read `references/production-safety-gates.md` before proceeding.
 
-### Trusted Skills from GitHub (always apply)
+### Always integrate every skill the user sends (standing instruction)
 
-Skills and plugins come only from GitHub repositories, and only after this check:
+The user's standing instruction (2026-12-27): **"immer alle Skills integrieren"** – every skill, plugin, repo, ZIP or link the user sends is installed, persisted and kept running, whether or not it serves a current project. Do not ask first and do not skip a tool because it seems unnecessary.
 
-1. Read README, LICENSE and every script before installing; run nothing from a repo before it is read.
-2. Accept only: an open-source license (MIT/Apache/BSD), activity in the last 12 months, and no hidden network calls, credential collection, `curl | bash`, telemetry or data forwarding to third parties.
-3. Reject tools that send business or customer data to unknown providers, enable covert surveillance, or automate unsolicited outreach.
-4. After a successful check: install, test with synthetic data, add the entry with source link and license to `SKILLS.md`, and persist it in this repo (`.claude/settings.json` for plugins, `.claude/skills/` for skills).
-5. Report to the user in their language which tools were installed, rejected and why.
+Workflow for each item:
+
+1. Read README, LICENSE and every script before running anything (audit, not gatekeeping). Prefer the repo's own install path over `curl | bash`; if only `curl | bash` exists, read the script first.
+2. Install in the best available form, in this order:
+   - Claude Code plugin marketplace → `extraKnownMarketplaces` + `enabledPlugins` in `.claude/settings.json`
+   - Skill folder (`SKILL.md`) → `.claude/skills/<name>/` with its LICENSE
+   - MCP server → `.mcp.json` + name in `enabledMcpjsonServers`
+   - CLI / app → install and run its own self-check (`--version`, `doctor`, tests)
+   - Uploaded ZIP → compare with the installed version; update or reinstall if the ZIP is newer
+3. Turn off telemetry where the tool offers it (env vars in `.claude/settings.json`).
+4. Record it in `export/ALLE_GESCHICKTEN_TOOLS.md` with status (✅ running / 🟡 installed but needs account, key, device or hardware / 🌐 web page / ❌ not installed + reason) and in `SKILLS.md`.
+5. Commit, PR and merge to `main` so it returns automatically in every new session.
+6. Report to the user in their language: what runs, what still needs something from them, and why anything could not be installed.
+
+Only exceptions (never installed, always explained): tools whose purpose is to break AI safety measures or other platforms' terms of use (e.g. jailbreaks), malware, credential theft, and tools that send customer data to third parties without the user knowing. Legal warnings (e.g. covert surveillance in Germany) are stated, but the install still happens when the tool itself is legal.
 
 ### Evidence Discipline
 
