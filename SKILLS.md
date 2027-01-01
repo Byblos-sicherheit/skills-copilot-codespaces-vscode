@@ -57,6 +57,7 @@
 - wacrm: https://github.com/ArnasDon/wacrm (MIT). تطبيق CRM كامل لواتساب، مش مهارة. محادثات الزباين بتمرق من Meta و Supabase وممكن OpenAI/Groq، يعني بدها عقد معالجة بيانات (DSGVO). عندك Byblos-CRM أصلاً.
 - rust-anything: https://github.com/erkamyaman/rust-anything (MIT، بلا تتبّع). بيحوّل برامج للغة Rust. ما بتلزم Byblos.
 - mcp-read-website-fast: https://github.com/just-every/mcp-read-website-fast (MIT). بيخلّي Claude يقرأ مواقع. Claude بيعرف يقرأ مواقع لحاله، والمواقع الممنوعة بالسحابة بتضل ممنوعة معه.
+- أدوات فحص السيارات (OBD-II): OBDium https://github.com/provrb/obdium (GPL-3.0، فيه MCP)، DDT4ALL https://github.com/cedricp/ddt4all (GPL-3.0)، autodiag https://github.com/autodiag2/autodiag (AGPL-3.0، فيه محاكي ELM327)، pyobd https://github.com/barracuda-fsh/pyobd (GPL-2.0)، open-mechanic https://github.com/speed785/open-mechanic (MIT، بيستعمل Claude). كلهم بيحتاجوا قطعة ELM327 بالسيارة. مثبّتين بالسحابة تحت /home/user/apps/obd (مش دائم).
 - free-for-dev (استضافة وإيميل وذكاء اصطناعي مجاني): https://github.com/ripienaar/free-for-dev. مدموجة بمهارة free-services.
 
 ## مهارات مجموعة Byblos (بهالمستودع)
