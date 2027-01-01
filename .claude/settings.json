@@ -25,7 +25,8 @@
     "ruview@ruview": true,
     "ruview-live@ruview": true,
     "mobile-mcp@mobile-mcp": true,
-    "mattpocock-skills@mattpocock": true
+    "mattpocock-skills@mattpocock": true,
+    "100x-engineer@100x-engineer-skill": true
   },
   "extraKnownMarketplaces": {
     "claude-plugins-official": {
@@ -122,6 +123,12 @@
       "source": {
         "source": "github",
         "repo": "mobile-next/mobile-mcp"
+      }
+    },
+    "100x-engineer-skill": {
+      "source": {
+        "source": "github",
+        "repo": "DeadInternetStudios/100x-engineer-skill"
       }
     }
   }
