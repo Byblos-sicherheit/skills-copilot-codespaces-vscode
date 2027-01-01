@@ -72,7 +72,7 @@
 | 48 | OBDium (provrb/obdium, GPL-3.0) | 🟡 | مبني من الكود (Rust/Tauri 1.6.0)، 54 اختبار نجحوا، البرنامج بيشتغل. فيه خادم MCP داخلي (http://127.0.0.1:PORT/mcp) بيشتغل من جوّا البرنامج. بدّه قطعة ELM327 وسيارة. مسح الأكواد مقفول لحتى تسمح فيه |
 | 49 | DDT4ALL (cedricp/ddt4all, GPL-3.0) | 🟡 | مثبّت، 334 اختبار نجحوا، البرنامج بيشتغل. بدّه قطعة OBD (ELM327/VLinker). تحذير: "Expert mode" ممكن يخرّب وحدات السيارة (ECU) |
 | 50 | autodiag (autodiag2/autodiag, AGPL-3.0) | ✅ | مبني ومثبّت (`autodiag`، `elm327sim`، `doipsim`)، اختبارات regression و smoke نجحوا. فيه محاكي ELM327، يعني بيشتغل بلا سيارة للتجربة |
-| 51 | pyobd (barracuda-fsh/pyobd, GPL-2.0) | 🟡 | المكتبة مثبّتة، 3 اختبارات نجحوا. واجهة البرنامج بدها wxPython: الموقع الجاهز ممنوع بالسحابة، فعم بنبنيها من الكود. بدّه ELM327 |
+| 51 | pyobd (barracuda-fsh/pyobd, GPL-2.0) | 🟡 | مثبّت مع الواجهة (wxPython 4.2.5 انبنى من الكود)، 3 اختبارات نجحوا، البرنامج بيفتح. بدّه قطعة ELM327 |
 | 52 | open-mechanic (speed785/open-mechanic, MIT) | 🟡 | مثبّت، 134 اختبار نجحوا، الأمر `open-mechanic` شغّال. التشخيص بالذكاء الاصطناعي بدّه مفتاح `ANTHROPIC_API_KEY` + قطعة OBD-II. بيانات السيارة بتروح لـ Claude |
 | 53 | GitHub Topics: car-diagnostics / obd-ii / obd2-scanner | 🌐 | صفحات قوائم، مش أدوات. الأدوات المهمة منها هي رقم 48-52 |
 
