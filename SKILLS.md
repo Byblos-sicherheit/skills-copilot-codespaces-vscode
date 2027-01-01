@@ -17,6 +17,7 @@
 | tokeneconomizer | بيوفّر استهلاك التوكنز – من Microsoft | https://github.com/microsoft/TokenEconomizer | MIT |
 | rea-video | تحليل فيديو مشهد بمشهد وطريقة إعادة صنعه | https://github.com/JuneYaooo/rea-video | Apache-2.0 |
 | replica-skill | تحليل تطبيق وبناء نسخة خاصة فيك | https://github.com/Jakeschincariol/replica-skill | MIT |
+| 100x-engineer (100x Engineer Skill) | بيخلّي الوكيل يثبت إنو الكود شغّال: يعيد الخطأ، يصلّحه، يفحص، مراجع مستقل، تقرير بصور `.100x/REPORT.html`. بيحتاج أداة `100x` (npm، إصدار 0.2.1 مع Checksum) | https://github.com/DeadInternetStudios/100x-engineer-skill | MIT |
 | superpowers | طريقة شغل كاملة للبرمجة: عصف أفكار، خطة، اختبارات أول (TDD)، تصحيح أخطاء منهجي، مراجعة | https://github.com/obra/superpowers | MIT |
 | mattpocock-skills | مهارات مهندس حقيقي: تشخيص الأخطاء، TDD، تحويل الفكرة لمواصفات ومهام، تحسين البنية | https://github.com/mattpocock/skills | MIT |
 | andrej-karpathy-skills | قواعد بتخلّي Claude يفكّر قبل ما يكتب، يبسّط، ويغيّر بس اللازم | https://github.com/multica-ai/andrej-karpathy-skills | MIT |

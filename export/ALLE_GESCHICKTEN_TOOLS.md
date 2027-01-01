@@ -68,6 +68,7 @@
 | 44 | OpenJarvis (طه AI) | 🟡 | شوف رقم 22 |
 | 45 | free-for-dev (استضافة وإيميل مجاني) | ✅ | جوّا مهارة free-services |
 | 46 | expo.dev | ✅ | شوف رقم 8 |
+| 47 | 100x Engineer Skill (DeadInternetStudios) | ✅ | إضافة `100x-engineer` 0.2.1 (13 مهارة) + أداة `100x` 0.2.1 من الإصدار الرسمي، الـ Checksum مطابق، `100x claude doctor`: 0 أخطاء. الأوامر: `/100x-engineer:100x`، `/100x-engineer:100x-cook`، `/100x-engineer:100x-mockup`، `/100x-engineer:100x-setup`. الإضافة بترجع لحالها، أداة `100x` لازم تنزل بكل جلسة سحابية جديدة |
 
 ## إضافات قديمة بدون رابط
 
